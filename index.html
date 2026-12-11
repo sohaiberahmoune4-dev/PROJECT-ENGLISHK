@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>English & Science Challenge</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<link rel="stylesheet" href="style.css">
+<body>
+   <!-- HEADER -->
+    <header>
+        <h1>English & Science Challenge</h1>
+        <p>Learn - Discover - Challenge</p>
+    </header>
+
+    <!-- WELCOME SECTION -->
+    <main>
+
+        <section id="welcome">
+            <h2>Welcome to the Challenge!</h2>
+
+            <p>
+                Test your knowledge and discover
+                how much you know about science.
+            </p>
+
+            <!-- PARTICIPANT INFORMATION -->
+            <form id="participantForm">
+
+                <label for="studentName">Your Name:</label>
+                <input
+                    type="text"
+                    id="studentName"
+                    placeholder="Enter your name"
+                    required
+                >
+
+                <label for="studentClass">Your Class:</label>
+                <input
+                    type="text"
+                    id="studentClass"
+                    placeholder="Enter your class"
+                    required
+                >
+
+                <button type="submit" id="startBtn">
+                    Start Challenge
+                </button>
+
+            </form>
+        </section>
+
+
+        <!-- QUIZ SECTION -->
+        <section id="quiz" hidden>
+
+            <h2>Science Quiz</h2>
+
+            <p>
+                Choose the FALSE statement in each question.
+            </p>
+           <div id="timer">
+    Time left: <span id="time">05:00</span>
+</div>
+            </div>
+
+            <p id="questionNumber">Question 1 / 5</p>
+
+
+            <!-- QUESTION 1 -->
+            <div class="question">
+
+                <h3>1. Which statement about the heart is FALSE?</h3>
+
+                <label>
+                    <input type="radio" name="q1" value="A">
+                    The heart pumps blood around the body.
+                </label>
+
+                <label>
+                    <input type="radio" name="q1" value="B">
+                    The human heart has four chambers.
+                </label>
+
+                <label>
+                    <input type="radio" name="q1" value="C">
+                    The heart produces oxygen.
+                </label>
+
+            </div>
+
+
+            <!-- QUESTION 2 -->
+            <div class="question">
+
+                <h3>2. Which statement about the lungs is FALSE?</h3>
+
+                <label>
+                    <input type="radio" name="q2" value="A">
+                    The lungs help us breathe.
+                </label>
+
+                <label>
+                    <input type="radio" name="q2" value="B">
+                    The lungs exchange oxygen and carbon dioxide.
+                </label>
+
+                <label>
+                    <input type="radio" name="q2" value="C">
+                    The lungs digest food.
+                </label>
+
+            </div>
+
+
+            <!-- QUESTION 3 -->
+            <div class="question">
+
+                <h3>3. Which statement about the brain is FALSE?</h3>
+
+                <label>
+                    <input type="radio" name="q3" value="A">
+                    The brain controls many body activities.
+                </label>
+
+                <label>
+                    <input type="radio" name="q3" value="B">
+                    The brain helps us remember information.
+                </label>
+
+                <label>
+                    <input type="radio" name="q3" value="C">
+                    The brain pumps blood through the body.
+                </label>
+
+            </div>
+
+
+            <!-- QUESTION 4 -->
+            <div class="question">
+
+                <h3>4. Which statement about water is FALSE?</h3>
+
+                <label>
+                    <input type="radio" name="q4" value="A">
+                    Water is made of hydrogen and oxygen.
+                </label>
+                <label>
+                    <input type="radio" name="q4" value="B">
+                    Pure water freezes at 0°C at standard pressure.
+                </label>
+
+                <label>
+                    <input type="radio" name="q4" value="C">
+                    Water is made of hydrogen and nitrogen.
+                </label>
+
+            </div>
+
+
+            <!-- QUESTION 5 -->
+            <div class="question">
+
+                <h3>5. Which statement about plants is FALSE?</h3>
+
+                <label>
+                    <input type="radio" name="q5" value="A">
+                    Plants use sunlight for photosynthesis.
+                </label>
+
+                <label>
+                    <input type="radio" name="q5" value="B">
+                    Plants absorb water through their roots.
+                </label>
+
+                <label>
+                    <input type="radio" name="q5" value="C">
+                    Plants get all their food by eating soil.
+                </label>
+
+            </div>
+
+
+            <!-- FUTURE QUESTIONS -->
+            <!-- Add more questions here later -->
+
+
+            <button type="button" id="submitBtn">
+                Submit Answers
+            </button>
+
+        </section>
+
+
+        <!-- RESULTS SECTION -->
+        <section id="results" hidden>
+
+            <h2>Your Results</h2>
+
+            <p id="resultName"></p>
+
+            <h3 id="score"></h3>
+
+            <p id="resultMessage"></p>
+
+            <button type="button" id="restartBtn">
+                Try Again
+            </button>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            English Club | Science Challenge
+        </p>
+
+        <p>Knowledge is Power!</p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
